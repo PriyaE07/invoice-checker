@@ -103,3 +103,8 @@ class AnswerKeyEntry(BaseModel):
     invoice_number: str
     errors: list[ErrorType]
     details: str
+
+
+class Finding(BaseModel):
+    error_type: ErrorType
+    details: str
