@@ -7,12 +7,13 @@ from faker import Faker
 from pydantic import BaseModel
 
 from invoice_checker.models import Invoice, LineItem, POLine, PurchaseOrder, Vendor
-from invoice_checker.money import calculate_totals, round_money
+from invoice_checker.money import round_money
 
 SEED = 42
 ORDER_START = date(2026, 8, 1)
 ORDER_END = date(2026, 10, 31)
 PAYMENT_TERMS = ["Net 30", "Net 15", "Due on receipt"]
+TAX_RATE = Decimal("0.0825")
 CATALOG = {
     "Office supplies": {
         "Printer paper, case of 10 reams": Decimal("54.99"),
@@ -118,6 +119,14 @@ def make_line_item(po_line: POLine) -> LineItem:
 
 def make_invoice_line_items(po: PurchaseOrder) -> list[LineItem]:
     return [make_line_item(po_line) for po_line in po.lines]
+
+
+def calculate_totals(items: list[LineItem]) -> tuple[Decimal, Decimal, Decimal]:
+    """Return (subtotal, tax, total) for a list of invoice line items."""
+    subtotal = round_money(sum((item.line_total for item in items), Decimal("0")))
+    tax = round_money(subtotal * TAX_RATE)
+    total = round_money(subtotal + tax)
+    return subtotal, tax, total
 
 
 def make_invoice_date(fake: Faker, order_date: date) -> date:
