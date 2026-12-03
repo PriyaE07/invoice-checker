@@ -1,0 +1,61 @@
+[
+  {
+    "invoice_id": "DOC-001",
+    "invoice_number": "INV-5001",
+    "errors": [
+      "overcharge",
+      "bad_math"
+    ],
+    "details": "Overcharge: 'Face masks, box of 50' billed at 8.48 each, but the PO price is 8.00 (+6%). Bad math: total shows 673.17, but subtotal 636.98 + tax 52.55 = 689.53."
+  },
+  {
+    "invoice_id": "DOC-002",
+    "invoice_number": "INV-5002",
+    "errors": [],
+    "details": "Clean: matches PO-1002."
+  },
+  {
+    "invoice_id": "DOC-003",
+    "invoice_number": "INV-5003",
+    "errors": [
+      "bank_details_changed"
+    ],
+    "details": "Bank details changed: invoice asks for payment to account ending 9770, but the vendor record has 3430."
+  },
+  {
+    "invoice_id": "DOC-004",
+    "invoice_number": "INV-5004",
+    "errors": [],
+    "details": "Clean: matches PO-1004."
+  },
+  {
+    "invoice_id": "DOC-006",
+    "invoice_number": "INV-5006",
+    "errors": [
+      "missing_po"
+    ],
+    "details": "Missing PO: the PO number (PO-1006) was removed."
+  },
+  {
+    "invoice_id": "DOC-026",
+    "invoice_number": "INV-5026",
+    "errors": [
+      "overbilling"
+    ],
+    "details": "Overbilling: 'Alcohol prep pads, box of 200' billed for 18 units, but the PO ordered 16."
+  },
+  {
+    "invoice_id": "DOC-040",
+    "invoice_number": "INV-5040",
+    "errors": [],
+    "details": "Clean: matches PO-1040."
+  },
+  {
+    "invoice_id": "DOC-061",
+    "invoice_number": "INV-5040",
+    "errors": [
+      "duplicate"
+    ],
+    "details": "Duplicate: exact copy of DOC-040 (INV-5040), same invoice number."
+  }
+]

@@ -103,3 +103,18 @@ invoice date is still in the past.
 
 **Lesson:** a seed only makes randomness repeatable. Anything else that
 changes between runs, such as the current date, has to be fixed too.
+
+## 12. A shared tolerance for math checks
+
+Differences smaller than 1.00 between an invoice's stated amounts and the
+recalculated ones are treated as rounding, not errors. Real vendors round
+tax per line or per invoice, round halves differently, or drop fractions of
+a cent, so a correct invoice can be off by a few cents. Flagging those would
+bury real problems under false alarms, and reviewers would stop reading the
+flags.
+
+The tolerance is a single constant, `MATH_TOLERANCE` in `money.py`, used by
+both the generator and the checker. Planted math errors are always between
+1.00 and 50.00, so every one is clearly above the tolerance, and the answer
+key never contains an error the checker is designed to ignore. If the
+tolerance changes, it changes in one place for both.

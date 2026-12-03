@@ -1,5 +1,6 @@
 from datetime import date
 from decimal import Decimal
+from typing import Literal
 
 from pydantic import BaseModel, EmailStr, Field
 
@@ -80,3 +81,25 @@ class Vendor(BaseModel):
     bank_account_last4: str = Field(pattern=r"^\d{4}$")
     vendor_phone: str
     category: str
+
+
+ErrorType = Literal[
+    "overcharge",
+    "overbilling",
+    "bad_math",
+    "duplicate",
+    "bank_details_changed",
+    "missing_po",
+]
+
+
+class InvoiceRecord(BaseModel):
+    invoice_id: str
+    invoice: Invoice
+
+
+class AnswerKeyEntry(BaseModel):
+    invoice_id: str
+    invoice_number: str
+    errors: list[ErrorType]
+    details: str
