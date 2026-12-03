@@ -86,3 +86,20 @@ be attributed to code changes rather than data changes.
 A small sample dataset is committed so the data format is visible without
 running anything. Full generated output, including PDFs, is excluded from
 Git because it is large and fully reproducible from the seed.
+
+## 11. Fixed date range for generated orders
+
+**Problem:** PO order dates were picked with
+`date_between(start_date="-90d", end_date="today")`. The seed fixed the
+random offset, but "-90d" and "today" are measured from the day the
+generator runs. Data generated on Nov 24 and again on Dec 3 had every order
+date shifted by 9 days, breaking the promise in decision 9. It also let
+invoice dates (up to 14 days after the order) land in the future.
+
+**Fix:** order dates are now picked between two fixed dates,
+`ORDER_START` and `ORDER_END`, defined next to `SEED` in the generator.
+The same seed now gives the same dates on any day, and the latest possible
+invoice date is still in the past.
+
+**Lesson:** a seed only makes randomness repeatable. Anything else that
+changes between runs, such as the current date, has to be fixed too.

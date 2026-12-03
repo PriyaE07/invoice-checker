@@ -47,6 +47,16 @@ class Invoice(BaseModel):
         )
     )
     currency: str = Field(default="USD", pattern=r"^[A-Z]{3}$")
+    bank_account_last4: str | None = Field(
+        default=None,
+        pattern=r"^\d{4}$",
+        description=(
+            "The last 4 digits of the bank account the vendor wants payment "
+            "sent to. Not a customer account number, routing number, or "
+            "invoice number. Return only the 4 digits, or null if no payment "
+            "account is shown."
+        ),
+    )
 
 
 class POLine(BaseModel):

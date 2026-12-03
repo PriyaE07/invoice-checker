@@ -1,0 +1,618 @@
+[
+  {
+    "invoice_number": "INV-5001",
+    "vendor_name": "Ferrell, Rice and Maddox",
+    "invoice_date": "2026-08-15",
+    "po_number": "PO-1001",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Syringes, box of 100",
+        "quantity": 17,
+        "unit_price": "24.50",
+        "line_total": "416.50"
+      },
+      {
+        "description": "Face masks, box of 50",
+        "quantity": 26,
+        "unit_price": "8.00",
+        "line_total": "208.00"
+      }
+    ],
+    "subtotal": "624.50",
+    "tax": "51.52",
+    "total": "676.02",
+    "currency": "USD",
+    "bank_account_last4": "8809"
+  },
+  {
+    "invoice_number": "INV-5002",
+    "vendor_name": "Ferrell, Rice and Maddox",
+    "invoice_date": "2026-09-28",
+    "po_number": "PO-1002",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Syringes, box of 100",
+        "quantity": 40,
+        "unit_price": "24.50",
+        "line_total": "980.00"
+      },
+      {
+        "description": "Nitrile gloves, box of 100",
+        "quantity": 37,
+        "unit_price": "12.00",
+        "line_total": "444.00"
+      },
+      {
+        "description": "Gauze pads, pack of 200",
+        "quantity": 7,
+        "unit_price": "16.25",
+        "line_total": "113.75"
+      },
+      {
+        "description": "Face masks, box of 50",
+        "quantity": 5,
+        "unit_price": "8.00",
+        "line_total": "40.00"
+      }
+    ],
+    "subtotal": "1577.75",
+    "tax": "130.16",
+    "total": "1707.91",
+    "currency": "USD",
+    "bank_account_last4": "8809"
+  },
+  {
+    "invoice_number": "INV-5003",
+    "vendor_name": "Morton-Chase",
+    "invoice_date": "2026-08-22",
+    "po_number": "PO-1003",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Paper cups, pack of 50",
+        "quantity": 16,
+        "unit_price": "6.50",
+        "line_total": "104.00"
+      },
+      {
+        "description": "Bottled water, case of 24",
+        "quantity": 24,
+        "unit_price": "5.99",
+        "line_total": "143.76"
+      },
+      {
+        "description": "Coffee beans, 1 kg",
+        "quantity": 19,
+        "unit_price": "18.00",
+        "line_total": "342.00"
+      }
+    ],
+    "subtotal": "589.76",
+    "tax": "48.66",
+    "total": "638.42",
+    "currency": "USD",
+    "bank_account_last4": "3430"
+  },
+  {
+    "invoice_number": "INV-5004",
+    "vendor_name": "Morton-Chase",
+    "invoice_date": "2026-08-24",
+    "po_number": "PO-1004",
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Stir sticks, box of 1000",
+        "quantity": 36,
+        "unit_price": "4.75",
+        "line_total": "171.00"
+      },
+      {
+        "description": "Coffee beans, 1 kg",
+        "quantity": 20,
+        "unit_price": "18.00",
+        "line_total": "360.00"
+      },
+      {
+        "description": "Bottled water, case of 24",
+        "quantity": 43,
+        "unit_price": "5.99",
+        "line_total": "257.57"
+      }
+    ],
+    "subtotal": "788.57",
+    "tax": "65.06",
+    "total": "853.63",
+    "currency": "USD",
+    "bank_account_last4": "3430"
+  },
+  {
+    "invoice_number": "INV-5005",
+    "vendor_name": "James Group",
+    "invoice_date": "2026-08-31",
+    "po_number": "PO-1005",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Coffee beans, 1 kg",
+        "quantity": 36,
+        "unit_price": "18.00",
+        "line_total": "648.00"
+      },
+      {
+        "description": "Stir sticks, box of 1000",
+        "quantity": 10,
+        "unit_price": "4.75",
+        "line_total": "47.50"
+      },
+      {
+        "description": "Bottled water, case of 24",
+        "quantity": 18,
+        "unit_price": "5.99",
+        "line_total": "107.82"
+      }
+    ],
+    "subtotal": "803.32",
+    "tax": "66.27",
+    "total": "869.59",
+    "currency": "USD",
+    "bank_account_last4": "6413"
+  },
+  {
+    "invoice_number": "INV-5006",
+    "vendor_name": "Edwards, Rios and Foster",
+    "invoice_date": "2026-08-13",
+    "po_number": "PO-1006",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Mop heads, pack of 6",
+        "quantity": 32,
+        "unit_price": "27.50",
+        "line_total": "880.00"
+      },
+      {
+        "description": "Trash bags, box of 250",
+        "quantity": 17,
+        "unit_price": "31.99",
+        "line_total": "543.83"
+      },
+      {
+        "description": "Paper towels, case of 12 rolls",
+        "quantity": 4,
+        "unit_price": "38.40",
+        "line_total": "153.60"
+      }
+    ],
+    "subtotal": "1577.43",
+    "tax": "130.14",
+    "total": "1707.57",
+    "currency": "USD",
+    "bank_account_last4": "6916"
+  },
+  {
+    "invoice_number": "INV-5007",
+    "vendor_name": "Walker LLC",
+    "invoice_date": "2026-11-11",
+    "po_number": "PO-1007",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Disinfectant spray, case of 12",
+        "quantity": 50,
+        "unit_price": "42.00",
+        "line_total": "2100.00"
+      },
+      {
+        "description": "Hand soap refill, 1 gallon",
+        "quantity": 9,
+        "unit_price": "14.95",
+        "line_total": "134.55"
+      },
+      {
+        "description": "Mop heads, pack of 6",
+        "quantity": 41,
+        "unit_price": "27.50",
+        "line_total": "1127.50"
+      }
+    ],
+    "subtotal": "3362.05",
+    "tax": "277.37",
+    "total": "3639.42",
+    "currency": "USD",
+    "bank_account_last4": "9973"
+  },
+  {
+    "invoice_number": "INV-5008",
+    "vendor_name": "James Group",
+    "invoice_date": "2026-09-29",
+    "po_number": "PO-1008",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Stir sticks, box of 1000",
+        "quantity": 8,
+        "unit_price": "4.75",
+        "line_total": "38.00"
+      },
+      {
+        "description": "Sugar packets, box of 1000",
+        "quantity": 5,
+        "unit_price": "11.25",
+        "line_total": "56.25"
+      },
+      {
+        "description": "Bottled water, case of 24",
+        "quantity": 45,
+        "unit_price": "5.99",
+        "line_total": "269.55"
+      },
+      {
+        "description": "Coffee beans, 1 kg",
+        "quantity": 10,
+        "unit_price": "18.00",
+        "line_total": "180.00"
+      }
+    ],
+    "subtotal": "543.80",
+    "tax": "44.86",
+    "total": "588.66",
+    "currency": "USD",
+    "bank_account_last4": "6413"
+  },
+  {
+    "invoice_number": "INV-5009",
+    "vendor_name": "Smith-Hickman",
+    "invoice_date": "2026-09-09",
+    "po_number": "PO-1009",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Sticky notes, pack of 24",
+        "quantity": 3,
+        "unit_price": "18.75",
+        "line_total": "56.25"
+      },
+      {
+        "description": "Black toner cartridge",
+        "quantity": 20,
+        "unit_price": "89.00",
+        "line_total": "1780.00"
+      }
+    ],
+    "subtotal": "1836.25",
+    "tax": "151.49",
+    "total": "1987.74",
+    "currency": "USD",
+    "bank_account_last4": "5787"
+  },
+  {
+    "invoice_number": "INV-5010",
+    "vendor_name": "Rodriguez, Figueroa and Sanchez",
+    "invoice_date": "2026-09-28",
+    "po_number": "PO-1010",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Face masks, box of 50",
+        "quantity": 7,
+        "unit_price": "8.00",
+        "line_total": "56.00"
+      },
+      {
+        "description": "Alcohol prep pads, box of 200",
+        "quantity": 23,
+        "unit_price": "6.99",
+        "line_total": "160.77"
+      },
+      {
+        "description": "Syringes, box of 100",
+        "quantity": 50,
+        "unit_price": "24.50",
+        "line_total": "1225.00"
+      }
+    ],
+    "subtotal": "1441.77",
+    "tax": "118.95",
+    "total": "1560.72",
+    "currency": "USD",
+    "bank_account_last4": "0265"
+  },
+  {
+    "invoice_number": "INV-5011",
+    "vendor_name": "Walker LLC",
+    "invoice_date": "2026-08-14",
+    "po_number": "PO-1011",
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Mop heads, pack of 6",
+        "quantity": 12,
+        "unit_price": "27.50",
+        "line_total": "330.00"
+      },
+      {
+        "description": "Hand soap refill, 1 gallon",
+        "quantity": 27,
+        "unit_price": "14.95",
+        "line_total": "403.65"
+      }
+    ],
+    "subtotal": "733.65",
+    "tax": "60.53",
+    "total": "794.18",
+    "currency": "USD",
+    "bank_account_last4": "9973"
+  },
+  {
+    "invoice_number": "INV-5012",
+    "vendor_name": "Smith-Hickman",
+    "invoice_date": "2026-08-28",
+    "po_number": "PO-1012",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Black toner cartridge",
+        "quantity": 25,
+        "unit_price": "89.00",
+        "line_total": "2225.00"
+      },
+      {
+        "description": "Ballpoint pens, box of 50",
+        "quantity": 3,
+        "unit_price": "12.50",
+        "line_total": "37.50"
+      },
+      {
+        "description": "Printer paper, case of 10 reams",
+        "quantity": 31,
+        "unit_price": "54.99",
+        "line_total": "1704.69"
+      },
+      {
+        "description": "Sticky notes, pack of 24",
+        "quantity": 15,
+        "unit_price": "18.75",
+        "line_total": "281.25"
+      }
+    ],
+    "subtotal": "4248.44",
+    "tax": "350.50",
+    "total": "4598.94",
+    "currency": "USD",
+    "bank_account_last4": "5787"
+  },
+  {
+    "invoice_number": "INV-5013",
+    "vendor_name": "Lee-Davis",
+    "invoice_date": "2026-09-19",
+    "po_number": "PO-1013",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Ballpoint pens, box of 50",
+        "quantity": 2,
+        "unit_price": "12.50",
+        "line_total": "25.00"
+      },
+      {
+        "description": "Black toner cartridge",
+        "quantity": 43,
+        "unit_price": "89.00",
+        "line_total": "3827.00"
+      },
+      {
+        "description": "Printer paper, case of 10 reams",
+        "quantity": 13,
+        "unit_price": "54.99",
+        "line_total": "714.87"
+      }
+    ],
+    "subtotal": "4566.87",
+    "tax": "376.77",
+    "total": "4943.64",
+    "currency": "USD",
+    "bank_account_last4": "2473"
+  },
+  {
+    "invoice_number": "INV-5014",
+    "vendor_name": "Ferrell, Rice and Maddox",
+    "invoice_date": "2026-10-01",
+    "po_number": "PO-1014",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Syringes, box of 100",
+        "quantity": 23,
+        "unit_price": "24.50",
+        "line_total": "563.50"
+      }
+    ],
+    "subtotal": "563.50",
+    "tax": "46.49",
+    "total": "609.99",
+    "currency": "USD",
+    "bank_account_last4": "8809"
+  },
+  {
+    "invoice_number": "INV-5015",
+    "vendor_name": "Walker LLC",
+    "invoice_date": "2026-08-06",
+    "po_number": "PO-1015",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Disinfectant spray, case of 12",
+        "quantity": 12,
+        "unit_price": "42.00",
+        "line_total": "504.00"
+      },
+      {
+        "description": "Hand soap refill, 1 gallon",
+        "quantity": 38,
+        "unit_price": "14.95",
+        "line_total": "568.10"
+      },
+      {
+        "description": "Mop heads, pack of 6",
+        "quantity": 17,
+        "unit_price": "27.50",
+        "line_total": "467.50"
+      }
+    ],
+    "subtotal": "1539.60",
+    "tax": "127.02",
+    "total": "1666.62",
+    "currency": "USD",
+    "bank_account_last4": "9973"
+  },
+  {
+    "invoice_number": "INV-5016",
+    "vendor_name": "Daniels, Adkins and Brown",
+    "invoice_date": "2026-08-14",
+    "po_number": "PO-1016",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Syringes, box of 100",
+        "quantity": 25,
+        "unit_price": "24.50",
+        "line_total": "612.50"
+      },
+      {
+        "description": "Alcohol prep pads, box of 200",
+        "quantity": 37,
+        "unit_price": "6.99",
+        "line_total": "258.63"
+      },
+      {
+        "description": "Face masks, box of 50",
+        "quantity": 13,
+        "unit_price": "8.00",
+        "line_total": "104.00"
+      },
+      {
+        "description": "Nitrile gloves, box of 100",
+        "quantity": 17,
+        "unit_price": "12.00",
+        "line_total": "204.00"
+      }
+    ],
+    "subtotal": "1179.13",
+    "tax": "97.28",
+    "total": "1276.41",
+    "currency": "USD",
+    "bank_account_last4": "6998"
+  },
+  {
+    "invoice_number": "INV-5017",
+    "vendor_name": "Walker LLC",
+    "invoice_date": "2026-10-13",
+    "po_number": "PO-1017",
+    "payment_terms": "Due on receipt",
+    "line_items": [
+      {
+        "description": "Hand soap refill, 1 gallon",
+        "quantity": 35,
+        "unit_price": "14.95",
+        "line_total": "523.25"
+      }
+    ],
+    "subtotal": "523.25",
+    "tax": "43.17",
+    "total": "566.42",
+    "currency": "USD",
+    "bank_account_last4": "9973"
+  },
+  {
+    "invoice_number": "INV-5018",
+    "vendor_name": "Edwards, Rios and Foster",
+    "invoice_date": "2026-10-06",
+    "po_number": "PO-1018",
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Paper towels, case of 12 rolls",
+        "quantity": 22,
+        "unit_price": "38.40",
+        "line_total": "844.80"
+      },
+      {
+        "description": "Disinfectant spray, case of 12",
+        "quantity": 40,
+        "unit_price": "42.00",
+        "line_total": "1680.00"
+      },
+      {
+        "description": "Trash bags, box of 250",
+        "quantity": 21,
+        "unit_price": "31.99",
+        "line_total": "671.79"
+      }
+    ],
+    "subtotal": "3196.59",
+    "tax": "263.72",
+    "total": "3460.31",
+    "currency": "USD",
+    "bank_account_last4": "6916"
+  },
+  {
+    "invoice_number": "INV-5019",
+    "vendor_name": "Lewis LLC",
+    "invoice_date": "2026-10-17",
+    "po_number": "PO-1019",
+    "payment_terms": "Net 30",
+    "line_items": [
+      {
+        "description": "Ethernet cable, 10 ft",
+        "quantity": 27,
+        "unit_price": "8.49",
+        "line_total": "229.23"
+      },
+      {
+        "description": "Wireless keyboard",
+        "quantity": 21,
+        "unit_price": "49.99",
+        "line_total": "1049.79"
+      },
+      {
+        "description": "USB-C docking station",
+        "quantity": 26,
+        "unit_price": "189.00",
+        "line_total": "4914.00"
+      }
+    ],
+    "subtotal": "6193.02",
+    "tax": "510.92",
+    "total": "6703.94",
+    "currency": "USD",
+    "bank_account_last4": "0341"
+  },
+  {
+    "invoice_number": "INV-5020",
+    "vendor_name": "Morton-Chase",
+    "invoice_date": "2026-10-12",
+    "po_number": "PO-1020",
+    "payment_terms": "Net 15",
+    "line_items": [
+      {
+        "description": "Paper cups, pack of 50",
+        "quantity": 43,
+        "unit_price": "6.50",
+        "line_total": "279.50"
+      },
+      {
+        "description": "Sugar packets, box of 1000",
+        "quantity": 25,
+        "unit_price": "11.25",
+        "line_total": "281.25"
+      }
+    ],
+    "subtotal": "560.75",
+    "tax": "46.26",
+    "total": "607.01",
+    "currency": "USD",
+    "bank_account_last4": "3430"
+  }
+]

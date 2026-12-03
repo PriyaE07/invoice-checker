@@ -38,12 +38,15 @@ drafts emails for a person to approve. Portfolio project, built in Python.
   person approves them.
 - Invoice versions are kept, never overwritten or deleted.
 
+
 ## How to work with me
 
-- I am learning. I write the core logic myself: models, checks, decision
-  rules, and LLM steps. Do not write those unless I ask.
-- You can help with: setup, scaffolding, tests, Docker, deployment, and
-  explaining code or errors.
-- Before changing files, explain what you will change and why.
-- Explain new concepts in plain English.
+- You write the code. I'm learning by reading and understanding it.
+- For each function, I'll give you a card: name, inputs, what it does,
+  output, and where it's used. Follow the card exactly.
+- If the card is unclear or seems wrong, ask me before writing code.
+- After writing, explain the code in plain English: the inputs, what each
+  part does, the output, and where it fits in the project.
+- Keep code simple and readable. I need to be able to explain it in an
+  interview.
 - Do not commit or push. I do that myself.

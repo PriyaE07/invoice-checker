@@ -1,13 +1,18 @@
 import json
+from datetime import date, timedelta
 from decimal import Decimal
 from pathlib import Path
 
 from faker import Faker
 from pydantic import BaseModel
 
-from invoice_checker.models import POLine, PurchaseOrder, Vendor
+from invoice_checker.models import Invoice, LineItem, POLine, PurchaseOrder, Vendor
+from invoice_checker.money import calculate_totals, round_money
 
 SEED = 42
+ORDER_START = date(2026, 8, 1)
+ORDER_END = date(2026, 10, 31)
+PAYMENT_TERMS = ["Net 30", "Net 15", "Due on receipt"]
 CATALOG = {
     "Office supplies": {
         "Printer paper, case of 10 reams": Decimal("54.99"),
@@ -87,7 +92,7 @@ def make_purchase_order(fake: Faker, vendor: Vendor, po_number: str) -> Purchase
     return PurchaseOrder(
         po_number=po_number,
         vendor_name=vendor.vendor_name,
-        order_date=fake.date_between(start_date="-90d", end_date="today"),
+        order_date=fake.date_between(start_date=ORDER_START, end_date=ORDER_END),
         lines=lines,
     )
 
@@ -102,6 +107,59 @@ def make_purchase_orders(
     return orders
 
 
+def make_line_item(po_line: POLine) -> LineItem:
+    return LineItem(
+        description=po_line.description,
+        quantity=po_line.quantity_ordered,
+        unit_price=po_line.unit_price,
+        line_total=round_money(po_line.quantity_ordered * po_line.unit_price),
+    )
+
+
+def make_invoice_line_items(po: PurchaseOrder) -> list[LineItem]:
+    return [make_line_item(po_line) for po_line in po.lines]
+
+
+def make_invoice_date(fake: Faker, order_date: date) -> date:
+    days_after_order = fake.random_int(1, 14)
+    return order_date + timedelta(days=days_after_order)
+
+
+def make_invoice(
+    fake: Faker, po: PurchaseOrder, vendor: Vendor, invoice_number: str
+) -> Invoice:
+    if vendor.vendor_name != po.vendor_name:
+        raise ValueError(
+            f"{po.po_number} belongs to {po.vendor_name!r}, not {vendor.vendor_name!r}"
+        )
+    line_items = make_invoice_line_items(po)
+    subtotal, tax, total = calculate_totals(line_items)
+    return Invoice(
+        invoice_number=invoice_number,
+        vendor_name=po.vendor_name,
+        po_number=po.po_number,
+        invoice_date=make_invoice_date(fake, po.order_date),
+        payment_terms=fake.random_element(PAYMENT_TERMS),
+        line_items=line_items,
+        subtotal=subtotal,
+        tax=tax,
+        total=total,
+        currency=po.currency,
+        bank_account_last4=vendor.bank_account_last4,
+    )
+
+
+def make_invoices(
+    fake: Faker, orders: list[PurchaseOrder], vendors: list[Vendor]
+) -> list[Invoice]:
+    vendors_by_name = {vendor.vendor_name: vendor for vendor in vendors}
+    invoices = []
+    for i, po in enumerate(orders):
+        vendor = vendors_by_name[po.vendor_name]
+        invoices.append(make_invoice(fake, po, vendor, f"INV-{5001 + i}"))
+    return invoices
+
+
 def save_json(items: list[BaseModel], path: Path) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     data = [item.model_dump(mode="json") for item in items]
@@ -113,8 +171,11 @@ def main() -> None:
     fake = Faker()
     vendors = make_vendors(fake, 10)
     orders = make_purchase_orders(fake, vendors, 20)
+    invoices = make_invoices(fake, orders, vendors)
     save_json(vendors, Path("data/sample/vendors.json"))
     save_json(orders, Path("data/sample/purchase_orders.json"))
+    save_json(invoices, Path("data/sample/invoices.json"))
     print(
-        f"Saved {len(vendors)} vendors and {len(orders)} purchase orders to data/sample/"  # noqa: E501
+        f"Saved {len(vendors)} vendors, {len(orders)} purchase orders "
+        f"and {len(invoices)} invoices to data/sample/"
     )
